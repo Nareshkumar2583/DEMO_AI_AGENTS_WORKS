@@ -36,7 +36,7 @@ AI AGENTS/
 ## Day 1 Content Overview
 
 ### 1. `1-Basic_ChatBot/`
-- Contains the initial notebook workspace (`2-Basic_ChatBot.ipynb`) prepared for basic chatbot experiments with `langgraph`, `langchain`, `langchain-groq`, `langchain-tavily`, `langsmith`, and `python-dotenv`.
+- **[`1-Basic_ChatBot/2-Basic_ChatBot.ipynb`](1-Basic_ChatBot/2-Basic_ChatBot.ipynb)**: A stateful **LangGraph Chatbot** powered by **Groq** (`ChatGroq`), **Tavily Web Search** (`TavilySearch`), and **MemorySaver** checkpointing for multi-turn conversations. Reads `GROQ_API_KEY` and `TAVILY_API_KEY` from `1-Basic_ChatBot/.env`.
 
 ### 2. `mcplangchain/` — Multi-Server MCP + LangGraph + Groq Agent
 A complete, working **ReAct AI Agent** that connects to multiple local **MCP (Model Context Protocol)** servers over `stdio` transport and uses **Groq** (`ChatGroq`) for reasoning and tool calling.
