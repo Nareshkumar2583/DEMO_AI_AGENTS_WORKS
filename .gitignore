@@ -17,3 +17,6 @@ wheels/
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+
+# LangGraph Studio local runtime state
+.langgraph_api/
